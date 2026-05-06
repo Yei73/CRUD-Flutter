@@ -1,0 +1,43 @@
+plugins {
+    id "com.android.application"
+    // START: FlutterFire Configuration
+    id "com.google.gms.google-services"
+    // END: FlutterFire Configuration
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.example.app_feeds"
+    compileSdk = 35            // ▶️ antes: 34
+
+    // (si ya tienes estas secciones en tu archivo, respeta las opciones que tengas)
+    defaultConfig {
+        applicationId "com.example.app_feeds"
+        minSdkVersion = flutter.minSdkVersion            // ▶️ recomendado para FlutterFire moderno
+        targetSdk = 35         // ▶️ agrega targetSdk
+        versionCode 1
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    // (mantén tus signingConfigs si los tienes)
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}

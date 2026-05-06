@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "688163969963",
+    "project_id": "feeds-1b714",
+    "storage_bucket": "feeds-1b714.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688163969963:android:664cac6c494a24a1a710ee",
+        "android_client_info": {
+          "package_name": "com.example.app_feeds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANNwU77mg61D69mnSN-CZ0fZib5kfR3Tc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
